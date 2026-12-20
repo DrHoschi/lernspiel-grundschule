@@ -1,10 +1,25 @@
-# Lernspiel Grundschule — Audit Current Status
+# Lernspiel Grundschule – Audit und aktueller Stand
+
+## 20. Dezember 2026 · AUD-04A-I1
+
+**Prüfung abgeschlossen, Freigabe zurückgestellt (HOLD).** Geprüft wurde `a1f4c915` auf `audit/chat-02-repository-backfill`. Die Produktversion bleibt `0.1.0-pre`. AUD-03 bleibt die eingefrorene Referenz. I1 ist implementiert und noch nicht eingefroren.
+
+Alle fünf Branch-Tests und alle fünf ursprünglichen Tests auf dem Branch-Code bestanden. Im Arbeitsbranch fehlen der Trainingssticker, die Cache-Aktualisierung für Bilder und Schriften sowie Teile der ursprünglichen Prüfungen. Bei einem Familienwechsel auf demselben Gerät enthalten die Elternansichten und beide CSV-Exporte weiterhin fremde Lerndaten. Bis zur Trennung der Daten nur synthetische Testkonten verwenden.
+
+**Als Nächstes** die Abweichungen zur Referenz gezielt beheben, den PIN-Schutz bei der Profilanlage klären und I1 erneut prüfen. I2, Datenmigration und eine Zusammenführung mit `main` sind offen.
+
+- [Prüfbericht mit Befunden und Abnahmekriterien](AUD-04A-I1_COMPLETION_SCOPE_REGRESSION_GATE.md)
+- [Dateiabgleich mit Prüfsummen](AUD-04A-I1_DATEIABGLEICH.csv)
+
+## Historischer Stand vom 19. September 2026
+
+Die folgenden Aussagen und damaligen nächsten Schritte beziehen sich auf AUD-01 und AUD-02.
 
 **Documentation date:** 2026-09-19  
 **Authoritative chat reconstruction window:** 2026-08-30 through 2026-09-04  
 **Repository:** DrHoschi/lernspiel-grundschule
 
-## Current authority
+## Authority at the end of AUD-02
 
 - **Reference snapshot:** `LS-PREMVP-REF-001`
 - **Reference source:** `CODES_Lernspiel-v2.0.zip`
